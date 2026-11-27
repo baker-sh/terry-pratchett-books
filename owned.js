@@ -27,6 +27,7 @@ const OWNED = [
   28, // The Amazing Maurice and His Educated Rodents
   29, // Night Watch
   31, // Monstrous Regiment
+  35, // Wintersmith
   36, // Making Money
   37, // Unseen Academicals
 ];
